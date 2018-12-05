@@ -14,18 +14,6 @@
 
 ![](https://user-images.githubusercontent.com/42384473/49519862-ffe24780-f8c7-11e8-87cc-5a790eb82b4c.png)
 
-**Morphological chart** 
-
-![](https://user-images.githubusercontent.com/42384473/49520037-6b2c1980-f8c8-11e8-9ec5-6ee6c754d313.png)
-
-Concept 1
-
-Concept 2
-
-Concept 3
-
-Concept 4
-
 
 
 
