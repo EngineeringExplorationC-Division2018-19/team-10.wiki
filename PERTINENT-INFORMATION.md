@@ -78,10 +78,24 @@ Link: (https://www.instructables.com/id/Polargraph-Drawing-Machine/).
 Direct solutions for the above problem
 1. iDraw robot
 
+![](https://user-images.githubusercontent.com/42384473/49518611-0f13c600-f8c5-11e8-9b15-1010b392c080.png)
+
    Robot House Acrylic DIY Drawing Robot.
+  
    Name of company designing it: Robot house.
+  
    Cost: Rs 15,000.
 Link for purchasing it online:https://www.amazon.com/iDraw-Drawing-Robot-Versatile-Handwriting-imitated/dp/B077B9NVMC
+
+2. AxiDraw V3
+
+
+
+The AxiDraw is a simple, modern, precise, and versatile pen plotter, capable of writing or drawing on almost any flat surface. It can write with your favourite fountain pens, permanent markers, and other writing implements to handle an endless variety of applications. Its unique design features a writing head that extends beyond the machine, making it possible to draw on objects bigger than the machine itself.
+
+Name of manufacture: Evil Mad Scientist in Sunnyvale, California.
+
+Cost: $418. 0: https://shop.evilmadscientist.com/productsmenu/846
 
 
 
