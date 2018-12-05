@@ -42,7 +42,7 @@ Title: CNC Drawing machine
 
 5. Polarograph drawing machine
 
-
+![](https://user-images.githubusercontent.com/42384473/49518379-84cb6200-f8c4-11e8-9d95-8dd696ad12b6.png)
 
 Maker :Euphy
 
