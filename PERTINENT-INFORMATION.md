@@ -89,13 +89,36 @@ Link for purchasing it online:https://www.amazon.com/iDraw-Drawing-Robot-Versati
 
 2. AxiDraw V3
 
-
+![](https://user-images.githubusercontent.com/42384473/49518793-847f9680-f8c5-11e8-8c60-bd368f7f42c2.png)
 
 The AxiDraw is a simple, modern, precise, and versatile pen plotter, capable of writing or drawing on almost any flat surface. It can write with your favourite fountain pens, permanent markers, and other writing implements to handle an endless variety of applications. Its unique design features a writing head that extends beyond the machine, making it possible to draw on objects bigger than the machine itself.
 
 Name of manufacture: Evil Mad Scientist in Sunnyvale, California.
 
 Cost: $418. 0: https://shop.evilmadscientist.com/productsmenu/846
+
+
+Reference:
+1)	Webpage:
+•	Cnc machine:https://www.instructables.com/id/Drawing-CNC/
+•	Pendulum hologram:https://www.instructable.com/id/A-simple-Harmonograph/
+•	Pintograph:http://waynesthisandthat.com/pintographs.html
+•	Cnc drawing machine: (https://www.instructables.com/id/CNC-Drawing-Arm/).
+•	Polargraphdrawing : (https://www.instructables.com/id/Polargraph-Drawing-Machine/).
+•	https://www.youtube.com/watch?v=YwZWg_JDoIc
+•	https://www.youtube.com/watch?v=HNQjzbWofIY
+•	https://www.youtube.com/watch?v=YNj0fyIXomc
+
+
+
+2)	Direct solution links.
+•	https://www.amazon.com/iDraw-Drawing-Robot-Versatile-Handwriting-imitated/dp/B077B9NVMC
+•	https://shop.evilmadscientist.com/productsmenu/846
+
+
+
+
+
 
 
 
