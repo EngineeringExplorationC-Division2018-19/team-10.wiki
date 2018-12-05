@@ -7,5 +7,7 @@ Objective:
 * It should be portable. 
 * It shouldn’t be heavy.
 
+![](https://user-images.githubusercontent.com/42384473/49516955-e984bd80-f8c0-11e8-9fd9-3fc689f6208d.png)
+
 
 
