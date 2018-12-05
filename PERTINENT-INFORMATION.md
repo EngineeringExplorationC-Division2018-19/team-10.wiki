@@ -21,5 +21,14 @@ Publisher: intructables.com
 Title: How to make a pendulum harmonograph
 
 Received from URL: https://www.instructable.com/id/A-simple-Harmonograph/
+3. Pintographs
+
+![](https://user-images.githubusercontent.com/42384473/49518029-a11acf00-f8c3-11e8-91eb-361c040c06c4.png)
+
+Author: EG
+
+Title: Pintograph
+
+Received from URL: http://waynesthisandthat.com/pintographs.html
 
 
