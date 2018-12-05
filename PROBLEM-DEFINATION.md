@@ -1,1 +1,2 @@
-A
+**Problem definition**
+ Design a drawing machine for arts and craft store which sketches in lesser duration of time. The machine is automated and user friendly. The machine should be portable and lesser weight.  The machine must work with  A4 size and lesser size paper. The cost should not exceed Rs.5000. The dimensions of the machine should be 15x20x8 inches. The machine should be  able to draw the patterns which are given by the user using software. The user must select the pattern from the patterns already given to him. The user must manually select the drawing tool and the colour with which the drawing is to be made.The drawing tools must be easily changable.
