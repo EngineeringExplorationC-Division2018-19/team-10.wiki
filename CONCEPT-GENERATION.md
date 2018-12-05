@@ -1,4 +1,4 @@
-**Use case diagram **
+**Use case diagram** 
 
 ![](https://user-images.githubusercontent.com/42384473/49519307-b34a3c80-f8c6-11e8-9c85-4892c15ce1ce.png)
 
@@ -9,3 +9,7 @@
 **The inputs, outputs of the system **
 
 ![](https://user-images.githubusercontent.com/42384473/49519672-88141d00-f8c7-11e8-8383-7b6458443f98.png)
+
+**Glass box representation** 
+
+
