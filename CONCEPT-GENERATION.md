@@ -12,4 +12,11 @@
 
 **Glass box representation** 
 
+![](https://user-images.githubusercontent.com/42384473/49519862-ffe24780-f8c7-11e8-87cc-5a790eb82b4c.png)
+
+**Morphological chart** 
+
+
+
+
 
