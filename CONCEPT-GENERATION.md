@@ -7,3 +7,5 @@
 ![](https://user-images.githubusercontent.com/42384473/49519523-2784e000-f8c7-11e8-81a5-086c74228db7.png)
 
 **The inputs, outputs of the system **
+
+![](https://user-images.githubusercontent.com/42384473/49519672-88141d00-f8c7-11e8-8383-7b6458443f98.png)
