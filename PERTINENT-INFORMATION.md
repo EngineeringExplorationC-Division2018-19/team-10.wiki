@@ -30,5 +30,15 @@ Author: EG
 Title: Pintograph
 
 Received from URL: http://waynesthisandthat.com/pintographs.html
+4. CNC drawing machine
+
+![](https://user-images.githubusercontent.com/42384473/49518156-f656e080-f8c3-11e8-90a1-4e245a814adf.png)
+
+Author: lingib
+
+Publisher: intructables.com
+
+Title: CNC Drawing machine
+
 
 
