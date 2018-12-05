@@ -4,6 +4,7 @@
 
 Concept 1
 
+![](https://user-images.githubusercontent.com/42384473/49524217-5c963000-f8d1-11e8-89ae-adc0eda20404.png)
 
 Concept 2
 
