@@ -1,1 +1,9 @@
+**Use case diagram **
+
 ![](https://user-images.githubusercontent.com/42384473/49519307-b34a3c80-f8c6-11e8-9c85-4892c15ce1ce.png)
+
+**Functional Structure**
+
+![](https://user-images.githubusercontent.com/42384473/49519523-2784e000-f8c7-11e8-81a5-086c74228db7.png)
+
+**The inputs, outputs of the system **
