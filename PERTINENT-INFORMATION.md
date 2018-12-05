@@ -10,4 +10,16 @@ Publisher: instructables.com
 Title: How to make a CNC Drawing machine
 
 Received from URL: https://www.instructables.com/id/Drawing-CNC/
+2. Pendulum Harmonograph
+
+![](https://user-images.githubusercontent.com/42384473/49517871-39648400-f8c3-11e8-998a-ea6e644a37c8.png)
+
+Author: AarOOn3y
+
+Publisher: intructables.com
+
+Title: How to make a pendulum harmonograph
+
+Received from URL: https://www.instructable.com/id/A-simple-Harmonograph/
+
 
