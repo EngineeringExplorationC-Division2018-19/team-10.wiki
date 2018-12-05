@@ -52,6 +52,40 @@ Tittle: polar graph drawing machine.
 
 Link: (https://www.instructables.com/id/Polargraph-Drawing-Machine/).
 
+**Components required:**
+* Three motors: two motors for the rotation of the mechanism and other one for rotation of the plank.
+* Servo motor: For the movement of the pen based on the input digrame.
+* Mounting board: For placing all the circuits
+* Color detecting sensors: these will be used to figure out the boundaries of the paper, so that they can stop sketching after they move out of the page.
+* Metal bars: for making the sketching arm.
+* Nut and bolts: for fixing the arms and other components together.
+* Holders or clamps: at the end of the arm to hold the pen or sketch.
+* Circuit boards: for running the sensors and coordinating the movement of the motor attached to plank and the motors rotating the arms to get some designs.
+* Gears: for the movement of the arms.
+* Wires and cables: for joining the motors and power source and circuit board with motors.
+* Micro controller: writing programs for coordination of motors.
+* Battery: for power supply for motors.
+* The machine must be semi-automated so that there is no must manual work needed, the user must change the pens according to his needs.
+* We need a software which can act as a interaction between user and machine.
+* Pen holder: To hold the in the position.
+* Springs: for maintaining the pressure on the pen.
+* LED: for indication purpose.
+* Arduniochip: used to save the programs on the circuit board.
+* Microprocessor: For processing the given programs.
+* Ardunio board: for saving the programs required.
+
+
+Direct solutions for the above problem
+1. iDraw robot
+
+   Robot House Acrylic DIY Drawing Robot.
+   Name of company designing it: Robot house.
+   Cost: Rs 15,000.
+Link for purchasing it online:https://www.amazon.com/iDraw-Drawing-Robot-Versatile-Handwriting-imitated/dp/B077B9NVMC
+
+
+
+
 
 
 
