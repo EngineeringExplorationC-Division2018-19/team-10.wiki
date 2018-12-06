@@ -10,6 +10,8 @@ Bill of materials
 
 3D modelling
 
+
+
 Sprint building
 
 * We have used 5 mm foam sheet for the base where all the components stand.we have used acrylic sheet the make our components,we used acrylic sheet to design stand for x-axis and y-axis components.The designs were created using inventor.
