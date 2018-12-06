@@ -10,7 +10,7 @@ Bill of materials
 
 3D modelling
 
-
+![](https://user-images.githubusercontent.com/42384473/49572859-ada23480-f962-11e8-99a0-340992957ffd.png)
 
 Sprint building
 
