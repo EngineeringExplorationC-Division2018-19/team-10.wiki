@@ -5,3 +5,18 @@ Circuit diagram
 Bill of materials
 
 3D modelling
+
+Sprint building
+
+* We have used 5 mm foam sheet for the base where all the components stand.we have used acrylic sheet the make our components,we used acrylic sheet to design stand for x-axis and y-axis components.The designs were created using inventor.
+We are using stepper motors to give motion to the component.We have used 12 volt (nema 17) stepper motor to move the drawing component along x-axis and 5 volt regular stepper motor to move the component on y-axis.We have used a servo motor to lift the pent based on the given code.We have used timing belt and pulleys to give motion for the components from the motor.We are using L298N drives to run the motors.   
+
+Sprint testing
+
+test 1 video
+
+https://youtu.be/ecFg5KtxOn0
+
+test 2 video
+
+https://youtu.be/bhZoaJaiKdQ
