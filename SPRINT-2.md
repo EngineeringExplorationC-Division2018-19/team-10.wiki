@@ -2,7 +2,11 @@
 
 Circuit diagram
 
+![](https://user-images.githubusercontent.com/42384473/49566576-1a143800-f951-11e8-9601-3530dd6d4510.png)
+
 Bill of materials
+
+
 
 3D modelling
 
