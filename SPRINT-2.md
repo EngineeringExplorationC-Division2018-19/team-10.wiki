@@ -6,7 +6,7 @@ Circuit diagram
 
 Bill of materials
 
-
+![](https://user-images.githubusercontent.com/42384473/49566710-ad4d6d80-f951-11e8-89e8-9245e8ce64d7.png)
 
 3D modelling
 
