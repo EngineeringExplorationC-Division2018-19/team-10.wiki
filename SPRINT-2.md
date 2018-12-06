@@ -13,6 +13,9 @@ We are using stepper motors to give motion to the component.We have used 12 volt
 
 Sprint testing
 
+testing pics
+
+
 test 1 video
 
 https://youtu.be/ecFg5KtxOn0
@@ -22,5 +25,7 @@ test 2 video
 https://youtu.be/bhZoaJaiKdQ
 
 final test after integrating parts
+
+https://youtu.be/TLireLr0ugA
 
 
